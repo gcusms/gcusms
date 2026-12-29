@@ -49,24 +49,12 @@
 ### GitHub Dashboard
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/0-profile-details.svg" />
-    <img alt="Profile Details" src="./profile-summary-card-output/github_dark/0-profile-details.svg" />
-  </picture>
+  <img alt="Profile Details" src="./profile-summary-card-output/github_dark/0-profile-details.svg" />
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/2-most-commit-language.svg" />
-    <img alt="Most Commit Language" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="48%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/4-productive-time.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/4-productive-time.svg" />
-    <img alt="Productive Time" src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="48%" />
-  </picture>
+  <img alt="Most Commit Language" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="48%" />
+  <img alt="Productive Time" src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="48%" />
 </p>
 
 ---
