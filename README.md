@@ -37,7 +37,11 @@
 ### Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- 正在自动同步 CSDN 最新文章……
+- [三维坐标的旋转矩阵转换测试Demo（ROS1 RVIZ）](https://blog.csdn.net/Msyusheng/article/details/141371410)
+- [ROS1通过rosbridge在局域网中控制turtle进行运动（PC和手机）--番外，清除浏览器缓存](https://blog.csdn.net/Msyusheng/article/details/137031003)
+- [ROS1通过rosbridge在局域网中控制turtle进行运动（PC和手机）](https://blog.csdn.net/Msyusheng/article/details/137000108)
+- [Docker-Learn（三）创建镜像Docker（换源）](https://blog.csdn.net/Msyusheng/article/details/136075272)
+- [Docker-Learn（二）保存、导入、使用Docker镜像](https://blog.csdn.net/Msyusheng/article/details/136072331)
 <!-- BLOG-POST-LIST:END -->
 
 ---
