@@ -1,32 +1,37 @@
-# Hit there 👋
+### Hi there, I'm Tac-50 👋
 
-<h3 align="left">GCUSMS</h3>
+> Waiting for me in the future.
 
-- 🌱 I’m currently learning ...
+- 🎓 Studying at **GCU**
+- 🤖 Focused on **AI & Python**
+- 🌱 Exploring intelligent applications and building useful tools
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=gcusms&show_icons=true&theme=onedark)[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gcusms)](https://github.com/gcusms/github-readme-stats)
-<!--
-**gcusms/gcusms** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-欢迎来到我的世界
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
+### Tech Stack
 
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,git,vscode&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,git,vscode&theme=light" />
+    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=py,pytorch,git,vscode&theme=dark" />
+  </picture>
+</p>
 
+---
 
-### 📺 其他笔记链接
-<!-- YOUTUBE:START -->
-- [GITHUB](https://github.com/gcusms)
-- [CSDN博客链接](https://blog.csdn.net/Msyusheng?spm=1000.2115.3001.5343)
-<!-- YOUTUBE:END -->
+### Links
 
+<p align="left">
+  <a href="https://blog.csdn.net/Msyusheng" target="_blank">
+    <img src="https://img.shields.io/badge/CSDN-技术博客-FC5531?style=flat-square&logo=csdn&logoColor=white" alt="CSDN" />
+  </a>
+</p>
 
+---
 
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gcusms/gcusms/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gcusms/gcusms/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/gcusms/gcusms/output/github-contribution-grid-snake-dark.svg" />
+</picture>
